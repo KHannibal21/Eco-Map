@@ -11,7 +11,7 @@
     "ios": {
       "supportsTablet": true,
       "config": {
-        "googleMapsApiKey": "AIzaSyBTD5OJJzyl7VkERcD_J7iOt8MXllmYbDg"
+        "googleMapsApiKey": ""
       },
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Қосымша сіздің орныңызды картада көрсету және ластану орындарын белгілеу үшін пайдаланады.",
@@ -29,7 +29,7 @@
       "predictiveBackGestureEnabled": false,
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyBTD5OJJzyl7VkERcD_J7iOt8MXllmYbDg"
+          "apiKey": ""
         }
       },
       "permissions": [
